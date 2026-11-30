@@ -504,3 +504,8 @@ Applied the same verified section fixes as Gainesville: flexible Services choice
 ## Mobile Menu label, November 23, 2026
 
 User requested “Menu” with a hamburger icon instead of “Explore this page” with an arrow, for both mobile versions. The saved sources already used a hamburger-only header toggle; added the visible Menu text and adjusted its pill control to fit the label plus icon. The closed control shows the hamburger; the expanded control retains its close icon. Existing aria-expanded/controls, Escape focus return, section-link dismissal, contact links and desktop navigation are preserved. Both pages passed interaction/header-fit checks at 320, 393, 768, 1024 and 1440px. HTML artifact pairs match. No deployment to GHL.
+
+
+## Hero benefit emphasis, December 1, 2026
+
+User requested more prominence for “Take the next step toward easier everyday conversations.” on both pages. Increased this line to 24px desktop/21px mobile, weight700, with comfortable 1.45 line height and a restrained 3px brand-sky left accent plus 16px inset. Wording and all other hero content remain unchanged. Checked computed style/no line overflow at 320/393/768/1440px for both pages; mobile Sherman text composition visually inspected.

@@ -59,3 +59,8 @@ Removed the 820px maximum width from .hc-services__intro at the user’s request
 ## IIC example image, December 1, 2026
 
 User supplied https://files.leadconnectorhq.com/file/6b0df59ebee3c6f17a0d735f/iic-hearing-aid-male-closeup-web.webp for IIC. Used it in the existing combined ITC/CIC/IIC style card on both pages, replacing the previous ITC example. The visible tag and alt text now identify the photo as an IIC example. The four-card structure, family heading, descriptions, layout and other images remain unchanged. Both HTML pairs match.
+
+
+## Hero benefit emphasis, December 1, 2026
+
+User requested more prominence for “Take the next step toward easier everyday conversations.” on both pages. Increased this line to 24px desktop/21px mobile, weight700, with comfortable 1.45 line height and a restrained 3px brand-sky left accent plus 16px inset. Wording and all other hero content remain unchanged. Checked computed style/no line overflow at 320/393/768/1440px for both pages; mobile Sherman text composition visually inspected.
