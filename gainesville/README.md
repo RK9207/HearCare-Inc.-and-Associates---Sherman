@@ -54,3 +54,8 @@ Verified four unique mappings in the intended order, nonempty alt text, four eag
 ## Services introduction width, December 1, 2026
 
 Removed the 820px maximum width from .hc-services__intro at the user’s request, allowing the Gainesville introduction to use the full section content width. Text and responsive margins are unchanged. Sherman remains unchanged.
+
+
+## IIC example image, December 1, 2026
+
+User supplied https://files.leadconnectorhq.com/file/6b0df59ebee3c6f17a0d735f/iic-hearing-aid-male-closeup-web.webp for IIC. Used it in the existing combined ITC/CIC/IIC style card on both pages, replacing the previous ITC example. The visible tag and alt text now identify the photo as an IIC example. The four-card structure, family heading, descriptions, layout and other images remain unchanged. Both HTML pairs match.
