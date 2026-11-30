@@ -42,3 +42,10 @@ User requested Your Visit immediately below What patients say on both pages. Mov
 ## Services image loading, December 1, 2026
 
 User requested removing lazy loading from Services photos on both pages after reporting delays when switching tabs. All four #services images now use loading="eager", including initially hidden panels. Other images retain their previous loading settings; async decoding, GHL URLs, dimensions and selector behavior are unchanged. Browser checks with exact local image fixtures verified all four requests and image decodes completed before any tab selection on each page. Live GHL/CDN response speed is not measured by that fixture. Complete HTML pairs match. This supersedes earlier Services lazy-loading guidance.
+
+
+## User-supplied style photo replacements, December 1, 2026
+
+Replaced all four hearing-aid comparison photos on both pages with the user-supplied GHL URLs. BTE: 6b0de409bee3c6f17a0b3805/e-1-signia-bte.webp; RIC: 6b0de4094da0c7681a5df719/e-2-signia-ric.webp; ITE: 6b0de40931e916138b37fcd9/e-3-starkey-ite.webp (corrected by user after initial duplicate RIC link); ITC: 6b0de409927691569cd403ea/itc-hearing-aid-web-optimized.webp. Updated alt text to generic style-example descriptions, as replacement image details could not be inspected. Changed the old CIC-specific example tag to “Smaller custom designs” for the supplied ITC image. Kept style-family descriptions, shared image note, card layout, contact destinations and Services eager loading. These replacement URLs supersede the earlier generated photo URLs; provenance/appearance of the replacements is user-supplied, not independently verified.
+
+Verified four unique mappings in the intended order, nonempty alt text, four eager Services images per page and identical complete HTML artifact pairs. Direct fetch of all four URLs was blocked by the environment proxy (CONNECT403), so live appearance, intrinsic dimensions and cropping need a GHL/browser check. No other images or scripts were edited.
