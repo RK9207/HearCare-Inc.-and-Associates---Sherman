@@ -94,3 +94,8 @@ User requested 40% larger logo on both pages. Multiplied logo column/width limit
 ## Restore mobile logo size, December 1, 2026
 
 User requested reverting only the mobile logo enlargement. At the existing mobile breakpoint (max639px), restored the previous212px logo width cap and52px image-height cap on both pages. The larger desktop/tablet sizes remain. Logo image, header colors, menu and contact controls are unchanged.
+
+
+## Compact logo-row padding, December 1, 2026
+
+User requested less top/bottom space in the top header containing the logo. Reduced logo-row padding to6px per side (previously12px desktop/tablet,10px mobile) on both pages, and reduced its minimum-height floor by16px so mobile whitespace actually contracts. Logo sizing, buttons and navigation-row spacing are unchanged. Compared before/after header row heights at320/393/768/1024/1440px on both pages using a4:1 logo fixture: row height decreased, logo size caps and navigation-row heights stayed unchanged. Both complete HTML pairs match.
