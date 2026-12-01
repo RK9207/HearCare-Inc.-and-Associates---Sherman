@@ -314,3 +314,8 @@ User supplied https://files.leadconnectorhq.com/file/6b0df59ebee3c6f17a0d735f/ii
 ## Header logo replacement, December 1, 2026
 
 Replaced the header logo source on both pages with the user-supplied transparent PNG: https://files.leadconnectorhq.com/file/6af40cdbddcd97ce5ac404ec/logo-hearcare-transparent.png. Existing responsive contain sizing, home link and accessible name remain intact. Footer logo remains absent. Complete HTML pairs match.
+
+
+## Updated header logo, December 1, 2026
+
+User supplied https://files.leadconnectorhq.com/file/6b0e277631e916138b3faf8c/hearcare-white-lg-1.jpg to replace the previous transparent PNG. Updated the header image source on both pages. Responsive sizing, accessible name, home destination and #003b53 header background remain unchanged. Both complete HTML pairs match.
