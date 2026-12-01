@@ -157,3 +157,8 @@ User supplied https://files.leadconnectorhq.com/file/6b0df59ebee3c6f17a0d735f/ii
 ## Hero benefit emphasis, December 1, 2026
 
 User requested more prominence for “Take the next step toward easier everyday conversations.” on both pages. Increased this line to 24px desktop/21px mobile, weight700, with comfortable 1.45 line height and a restrained 3px brand-sky left accent plus 16px inset. Wording and all other hero content remain unchanged. Checked computed style/no line overflow at 320/393/768/1440px for both pages; mobile Sherman text composition visually inspected.
+
+
+## Header background, December 1, 2026
+
+User requested #003b53. Set the header background to that exact color on both pages; other background tokens and sections are unchanged. Complete HTML pairs match.
