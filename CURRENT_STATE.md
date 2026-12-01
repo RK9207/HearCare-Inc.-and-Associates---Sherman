@@ -204,3 +204,8 @@ Both pages passed nine widths320/360/393/500/639/640/768/1024/1440px: visible la
 ## Distinct mobile Text Us styling, December 1, 2026
 
 User requested visual distinction between mobile call/text halves. On both pages the sticky Text Us action now has a white background and #003b53 text/phone number/message icon, including hover. Call Us retains its existing blue treatment. Contact destinations, split layout, focus indication and reserved footer space remain unchanged. Computed background/text/SVG stroke checks passed at320/393/639px on both pages. Complete HTML pairs match.
+
+
+## Edge-to-edge mobile contact bar, December 1, 2026
+
+Removed outer container padding from the split sticky bar on both pages at the user’s request. Call Us and Text Us now fill equal halves from edge to edge, without a surrounding blue gutter. Moved bottom safe-area allowance into each action so its background extends to the bottom while keeping content above the home indicator. Updated no-JS/footer fallback height to52px plus safe area; existing ResizeObserver handles actual height. Retained internal button spacing, white/dark-blue Text Us styling and local links. Edge geometry, zero container padding/gaps and footer clearance verified at320/393/639px on both pages. Complete HTML pairs match.
