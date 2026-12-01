@@ -367,3 +367,10 @@ Cards now show full-width 4:3 photos above the copy at all sizes. Desktop retain
 ## Requested text removals, November 27, 2026
 
 Removed the “Here for someone you love?” family-support sentence from the listening-difficulties section and all four visible “Illustrative service image” captions from Services on both pages. Removed their unused CSS. Service photos, descriptive alt text, panel titles/descriptions, style-comparison image note, navigation, contact data and behavior are retained. This explicit user request supersedes earlier instructions to display those service-image captions. Both complete HTML pairs match.
+
+
+## Call Us and split mobile contact bar, December 1, 2026
+
+User requested “Call Us” instead of “Call” on CTA buttons and two equal sticky mobile actions: Call Us + number and Text Us + number, with respective phone/message icons. Applied to both pages. Header accessible call labels and contact-sync script now use Call Us. The bottom bar preserves each practice’s existing tel/sms destinations and number data hooks. Each half shows a label above the number beside an18px icon, with a subtle divider and no outer border. Target heights remain at least52px. The bar is still hidden on desktop and while the appointment dialog is open. Added ResizeObserver-based body clearance so enlarged text and safe-area padding do not cover the footer.
+
+Both pages passed nine widths320/360/393/500/639/640/768/1024/1440px: visible labels, correct local tel/SMS links and icons, equal action widths, normal/200% text reflow, reserved footer clearance, header fit and modal hide/restore. Scoped full axe checks passed at320/393px. Sherman320px bar visually inspected. No actual calls or SMS were initiated. Exact external images were not needed for these scoped interaction checks; cached fonts used. Complete HTML pairs match.

@@ -868,16 +868,22 @@ a:hover{ color:var(--hc-navy); }
 .hc-options .hc-more,
 .hc-map__status{ --hc-muted:var(--hc-ink); }
 
-/* ---------- Mobile sticky call ---------- */
+/* ---------- Mobile sticky contact actions ---------- */
 .hc-callbar{ display:none; }
 @media (max-width:639px){
-  body{ padding-bottom:calc(52px + env(safe-area-inset-bottom)); }
+  body{ padding-bottom:var(--hc-callbar-height,calc(60px + env(safe-area-inset-bottom))); }
   .hc-callbar{
-    display:flex; position:fixed; left:0; right:0; bottom:0; z-index:90;
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); position:fixed; left:0; right:0; bottom:0; z-index:90;
     padding:4px 12px calc(4px + env(safe-area-inset-bottom)); background:var(--hc-sky);
     box-shadow:0 -4px 16px rgba(0,74,105,.15);
   }
-  .hc-callbar a{ flex:1; display:flex; align-items:center; justify-content:center; gap:10px; min-height:44px; color:var(--hc-ink); font-weight:600; font-size:1.125rem; text-decoration:none; border:0; border-radius:8px; }
+  .hc-callbar a{ display:flex; align-items:center; justify-content:center; gap:8px; min-width:0; min-height:52px; padding:4px 6px; color:var(--hc-ink); font-weight:600; font-size:1rem; line-height:1.25; text-decoration:none; border:0; border-radius:0; }
+  .hc-callbar a + a{ border-left:1px solid rgba(0,59,83,.3); }
+  .hc-callbar .hc-icon{ width:18px; height:18px; flex:none; }
+  .hc-callbar__copy{ display:flex; flex-direction:column; align-items:flex-start; min-width:0; overflow-wrap:anywhere; }
+  .hc-callbar [data-contact-display]{ font-size:.875rem; line-height:1.35; }
+  .hc-callbar a:hover{ background:var(--hc-sky-hover); }
+  .hc-callbar a:focus-visible{ outline:3px solid var(--hc-navy); outline-offset:-3px; }
   html.hc-modal-open .hc-callbar{ display:none; }
 }
 
@@ -940,9 +946,9 @@ a:hover{ color:var(--hc-navy); }
     </a>
 
     <div class="hc-header__actions">
-      <a class="hc-btn hc-btn--call hc-header__call" href="tel:+19032062442" data-contact-tel aria-label="Call 903-206-2442">
+      <a class="hc-btn hc-btn--call hc-header__call" href="tel:+19032062442" data-contact-tel aria-label="Call Us 903-206-2442">
         <svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg>
-        <span>Call <span data-contact-display>903-206-2442</span></span>
+        <span>Call Us <span data-contact-display>903-206-2442</span></span>
       </a>
       <a class="hc-btn hc-btn--appt" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment>
         <svg class="hc-icon" aria-hidden="true"><use href="#i-calendar"/></svg>
@@ -1000,7 +1006,7 @@ a:hover{ color:var(--hc-navy); }
       <div class="hc-cta">
         <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel>
           <svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg>
-          <span>Call <span data-contact-display>903-206-2442</span></span>
+          <span>Call Us <span data-contact-display>903-206-2442</span></span>
         </a>
         <a class="hc-btn hc-btn--appt" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment>
           <svg class="hc-icon" aria-hidden="true"><use href="#i-calendar"/></svg>
@@ -1260,7 +1266,7 @@ a:hover{ color:var(--hc-navy); }
       <div class="hc-proof-cta">
         <p>Have questions about your hearing? Contact our Sherman office.</p>
         <div class="hc-cta">
-          <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call <span data-contact-display>903-206-2442</span></span></a>
+          <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Us <span data-contact-display>903-206-2442</span></span></a>
           <a class="hc-btn hc-btn--appt" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment><svg class="hc-icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Request Appointment</span></a>
         </div>
       </div>
@@ -1324,7 +1330,7 @@ a:hover{ color:var(--hc-navy); }
     <div class="hc-process__contact">
       <p>Ready to start with a hearing test?</p>
       <div class="hc-cta">
-        <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call <span data-contact-display>903-206-2442</span></span></a>
+        <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Us <span data-contact-display>903-206-2442</span></span></a>
         <a class="hc-btn hc-btn--appt" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment><svg class="hc-icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Request Appointment</span></a>
         <a class="hc-textlink" href="sms:+19032062442" data-contact-sms><svg class="hc-icon" aria-hidden="true"><use href="#i-message"/></svg>Text us</a>
       </div>
@@ -1368,7 +1374,7 @@ a:hover{ color:var(--hc-navy); }
       </div>
     </div>
     <div class="hc-brands"><h3>Choice across eight manufacturers</h3><ul><li>Widex</li><li>Starkey</li><li>Unitron</li><li>Signia</li><li>Oticon</li><li>ReSound</li><li>Rexton</li><li>Phonak</li></ul><p>Your hearing needs and lifestyle guide the recommendation.</p></div>
-    <div class="hc-options__contact"><h3>Find an option that suits your hearing</h3><div class="hc-cta"><a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call <span data-contact-display>903-206-2442</span></span></a><a class="hc-textlink" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment>Request Appointment</a></div></div>
+    <div class="hc-options__contact"><h3>Find an option that suits your hearing</h3><div class="hc-cta"><a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Us <span data-contact-display>903-206-2442</span></span></a><a class="hc-textlink" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment>Request Appointment</a></div></div>
   </div>
 </section>
 
@@ -1406,7 +1412,7 @@ a:hover{ color:var(--hc-navy); }
     <div class="hc-pay__contact">
       <p>Questions about insurance or payment? Talk with our team.</p>
       <div class="hc-cta">
-        <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call <span data-contact-display>903-206-2442</span></span></a>
+        <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Us <span data-contact-display>903-206-2442</span></span></a>
         <a class="hc-textlink" href="sms:+19032062442" data-contact-sms><svg class="hc-icon" aria-hidden="true"><use href="#i-message"/></svg>Text us your question</a>
       </div>
     </div>
@@ -1482,7 +1488,7 @@ a:hover{ color:var(--hc-navy); }
           </li>
         </ul>
           <div class="hc-loc__actions">
-          <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call <span data-contact-display>903-206-2442</span></span></a>
+          <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel><svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Us <span data-contact-display>903-206-2442</span></span></a>
           <a class="hc-btn hc-btn--appt" href="sms:+19032062442" data-contact-sms><svg class="hc-icon" aria-hidden="true"><use href="#i-message"/></svg><span>Text us</span></a>
         </div>
         </div>
@@ -1515,7 +1521,7 @@ a:hover{ color:var(--hc-navy); }
     <div class="hc-cta">
       <a class="hc-btn hc-btn--call" href="tel:+19032062442" data-contact-tel>
         <svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg>
-        <span>Call <span data-contact-display>903-206-2442</span></span>
+        <span>Call Us <span data-contact-display>903-206-2442</span></span>
       </a>
       <a class="hc-btn hc-btn--appt" href="https://api.onspirepulse.com/widget/form/8wW1RhQrj7egDZ93IJlJ" data-open-appointment>
         <svg class="hc-icon" aria-hidden="true"><use href="#i-calendar"/></svg>
@@ -1544,7 +1550,7 @@ a:hover{ color:var(--hc-navy); }
         <h2>Sherman office</h2>
         <address>1800 N. Travis St, Suite D<br>Sherman, TX 75092</address>
         <p>Mon to Thu, 9:00am to 5:00pm<br>Fri by appointment only</p>
-        <p><a href="tel:+19032062442" data-contact-tel><span>Call <span data-contact-display>903-206-2442</span></span></a> or <a href="sms:+19032062442" data-contact-sms>text us</a></p>
+        <p><a href="tel:+19032062442" data-contact-tel><span>Call Us <span data-contact-display>903-206-2442</span></span></a> or <a href="sms:+19032062442" data-contact-sms>text us</a></p>
       </div>
       <nav class="hc-footer__links" aria-label="Footer links">
         <h2>Useful links</h2>
@@ -1558,11 +1564,15 @@ a:hover{ color:var(--hc-navy); }
   </div>
 </footer>
 
-<!-- ===================== MOBILE STICKY CALL ===================== -->
-<div class="hc-callbar">
+<!-- ===================== MOBILE STICKY CONTACT ===================== -->
+<div class="hc-callbar" role="group" aria-label="Call or text our office">
   <a href="tel:+19032062442" data-contact-tel>
     <svg class="hc-icon" aria-hidden="true"><use href="#i-phone"/></svg>
-    <span>Call <span data-contact-display>903-206-2442</span></span>
+    <span class="hc-callbar__copy"><span>Call Us</span><span data-contact-display>903-206-2442</span></span>
+  </a>
+  <a href="sms:+19032062442" data-contact-sms>
+    <svg class="hc-icon" aria-hidden="true"><use href="#i-message"/></svg>
+    <span class="hc-callbar__copy"><span>Text Us</span><span data-contact-display>903-206-2442</span></span>
   </a>
 </div>
 
@@ -1668,7 +1678,18 @@ a:hover{ color:var(--hc-navy); }
   document.querySelectorAll('[data-contact-tel]').forEach(function (a) { a.setAttribute('href', 'tel:' + CONTACT.tel); });
   document.querySelectorAll('[data-contact-sms]').forEach(function (a) { a.setAttribute('href', 'sms:' + CONTACT.sms); });
   document.querySelectorAll('[data-contact-display]').forEach(function (el) { el.textContent = CONTACT.display; });
-  document.querySelectorAll('[aria-label^="Call "]').forEach(function (el) { el.setAttribute('aria-label', 'Call ' + CONTACT.display); });
+  document.querySelectorAll('[aria-label^="Call "]').forEach(function (el) { el.setAttribute('aria-label', 'Call Us ' + CONTACT.display); });
+
+  /* Reserve the actual split contact bar height, including text resizing and safe area. */
+  var contactBar = document.querySelector('.hc-callbar');
+  function updateContactBarSpace() {
+    if (!contactBar || window.innerWidth > 639) return;
+    var height = Math.ceil(contactBar.getBoundingClientRect().height);
+    if (height > 0) document.documentElement.style.setProperty('--hc-callbar-height', height + 'px');
+  }
+  if (contactBar && window.ResizeObserver) new ResizeObserver(updateContactBarSpace).observe(contactBar);
+  window.addEventListener('resize', updateContactBarSpace);
+  updateContactBarSpace();
 
   /* Appointment dialog. Links fall back to the hosted form if JS or <dialog> is unavailable. */
   var dlg = document.getElementById('hc-appt');
