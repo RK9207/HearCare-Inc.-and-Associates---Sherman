@@ -514,3 +514,8 @@ User requested more prominence for “Take the next step toward easier everyday 
 ## Header background, December 1, 2026
 
 User requested #003b53. Set the header background to that exact color on both pages; other background tokens and sections are unchanged. Complete HTML pairs match.
+
+
+## Header logo enlarged 40%, December 1, 2026
+
+User requested 40% larger logo on both pages. Multiplied logo column/width limits and image max heights by1.4: desktop column430→602px and image72→100.8px; default/tablet columns280→392px and250→350px; image52→72.8px; mobile logo max212→296.8px. Flexible grid columns still shrink to available space on narrow screens so the logo does not collide with actions. Actual narrow-screen growth is constrained by the viewport. Existing logo URL, background, buttons and links are unchanged. Both pages passed header fit/noncollision checks at320/393/639/768/899/1024/1199/1200/1440/1920px using a4:1 image fixture; actual GHL logo pixels were not re-fetched. Complete HTML pairs match.
