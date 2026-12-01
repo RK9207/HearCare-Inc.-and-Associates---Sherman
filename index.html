@@ -155,7 +155,7 @@ a:hover{ color:var(--hc-navy); }
 
 /* ---------- Hero: approved Step 5 split composition ---------- */
 .hc-hero--split{ position:relative; padding:64px 0 72px; background:linear-gradient(115deg,var(--hc-navy) 0%,var(--hc-navy) 58%,var(--hc-navy-deep) 100%); color:var(--hc-white); }
-.hc-hero__grid{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); grid-template-areas:"copy media" "actions media" "facts media"; column-gap:64px; align-items:start; position:relative; }
+.hc-hero__grid{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); grid-template-areas:"copy media" "actions media"; column-gap:64px; align-items:start; position:relative; }
 .hc-hero__text{ grid-area:copy; max-width:580px; }
 .hc-hero__eyebrow{ font-size:.875rem; line-height:1.5; font-weight:600; letter-spacing:.055em; text-transform:uppercase; color:#b7dcf5; }
 .hc-hero--split h1{ margin-top:18px; color:var(--hc-white); font-size:clamp(2rem,3vw,2.625rem); line-height:1.2; letter-spacing:-.025em; text-wrap:wrap; }
@@ -175,9 +175,6 @@ a:hover{ color:var(--hc-navy); }
 .hc-hero--split .hc-textlink{ color:var(--hc-white); }
 .hc-hero--split .hc-textlink:hover{ color:var(--hc-sky); }
 .hc-hero--split :focus-visible{ outline:3px solid var(--hc-sky); outline-offset:4px; box-shadow:0 0 0 2px var(--hc-navy); }
-.hc-facts{ grid-area:facts; list-style:none; margin:22px 0 0; padding:0; display:grid; gap:7px; font-size:1rem; line-height:1.5; color:#d6e7f1; }
-.hc-facts li{ display:flex; align-items:flex-start; gap:10px; }
-.hc-facts .hc-icon{ width:18px; height:18px; margin-top:3px; color:var(--hc-sky); }
 .hc-hero__media{ grid-area:media; position:relative; align-self:stretch; margin:0; min-height:570px; border-radius:96px 18px 18px 18px; }
 .hc-hero__media::after{ content:""; position:absolute; z-index:0; inset:18px -18px -18px 18px; border:1px solid rgba(120,187,233,.45); border-radius:96px 18px 18px 18px; pointer-events:none; }
 .hc-hero__media img{ position:absolute; z-index:1; inset:0; width:100%; height:100%; object-fit:cover; object-position:51% 46%; border-radius:inherit; }
@@ -190,7 +187,7 @@ a:hover{ color:var(--hc-navy); }
 @media (max-width:1199px) and (min-width:1024px){ .hc-hero__grid{ column-gap:42px; } .hc-hero--split h1{ font-size:clamp(2rem,3.25vw,2.5rem); } .hc-hero--split .hc-btn{ padding-inline:16px; } }
 @media (max-width:1023px){
   .hc-hero--split{ padding:44px 0 48px; }
-  .hc-hero__grid{ grid-template-columns:minmax(0,1fr); grid-template-areas:"copy" "proof" "actions" "facts" "media"; }
+  .hc-hero__grid{ grid-template-columns:minmax(0,1fr); grid-template-areas:"copy" "proof" "actions" "media"; }
   .hc-hero__text{ max-width:680px; }
   .hc-hero--split h1{ max-width:680px; font-size:clamp(2rem,6.2vw,3rem); margin-top:14px; }
   .hc-hero__lead{ max-width:640px; margin-top:18px; }
@@ -200,7 +197,6 @@ a:hover{ color:var(--hc-navy); }
   .hc-badge__score{ font-size:1.875rem; }
   .hc-badge__meta{ font-size:.9375rem; gap:3px; }
   .hc-hero__actions{ margin-top:20px; }
-  .hc-facts{ margin-top:18px; }
   .hc-hero__media{ margin-top:30px; min-height:0; aspect-ratio:4 / 3; border-radius:56px 14px 14px 14px; }
   .hc-hero__media::after{ display:none; }
   .hc-hero__media img{ object-position:50% 46%; }
@@ -215,7 +211,6 @@ a:hover{ color:var(--hc-navy); }
   .hc-hero--split .hc-cta{ grid-template-columns:minmax(0,1fr); gap:10px; }
   .hc-hero--split .hc-btn{ white-space:normal; }
   .hc-hero--split .hc-textlink{ font-size:1rem; }
-  .hc-facts{ font-size:1rem; }
   .hc-hero__media{ margin-top:26px; }
 }
 
@@ -232,7 +227,6 @@ a:hover{ color:var(--hc-navy); }
 .hc-hero--split .hc-btn--call{ box-shadow:0 8px 22px rgba(0,20,32,.18); }
 .hc-hero--split .hc-btn--appt{ background:rgba(255,255,255,.035); }
 .hc-hero--split .hc-btn--appt:hover{ background:var(--hc-white); }
-.hc-facts{ margin-top:20px; padding:16px 18px; background:rgba(255,255,255,.045); border:1px solid rgba(183,220,245,.17); border-radius:14px; }
 .hc-badge{ padding:20px 24px; border-radius:18px; box-shadow:0 16px 36px rgba(0,20,32,.22); }
 @media (max-width:1023px){
  .hc-hero__media{ border-radius:72px 20px 20px 20px; }
@@ -245,12 +239,11 @@ a:hover{ color:var(--hc-navy); }
  .hc-hero--split .hc-hero__headline-local{ margin-top:0; }
  .hc-hero__eyebrow{ display:block; width:fit-content; padding:7px 11px; font-size:.8125rem; }
  .hc-hero__benefit{ padding-left:12px; }
- .hc-facts{ padding:14px; }
  .hc-hero__media{ border-radius:56px 16px 16px 16px; }
 }
 
 /* User-selected compact Google proof, placed below Hero actions. */
-.hc-hero__grid{ grid-template-areas:"copy media" "actions media" "proof media" "facts media"; }
+.hc-hero__grid{ grid-template-areas:"copy media" "actions media" "proof media"; }
 .hc-hero--split .hc-badge{ grid-area:proof; align-self:start; justify-self:start; margin:18px 0 0; padding:0; min-height:48px; gap:12px; background:transparent; border:0; border-radius:4px; box-shadow:none; color:var(--hc-white); }
 .hc-hero--split .hc-badge:hover{ color:var(--hc-white); }
 .hc-badge__google{ display:block; width:24px; height:24px; flex:0 0 24px; }
@@ -261,7 +254,7 @@ a:hover{ color:var(--hc-navy); }
 .hc-hero--split .hc-badge__meta .hc-stars__fill{ color:#f3bf58; }
 .hc-hero--split .hc-badge__meta .hc-stars svg{ width:17px; height:17px; }
 @media (max-width:1023px){
- .hc-hero__grid{ grid-template-areas:"copy" "actions" "proof" "facts" "media"; }
+ .hc-hero__grid{ grid-template-areas:"copy" "actions" "proof" "media"; }
  .hc-hero--split .hc-badge{ margin-top:16px; }
 }
 
@@ -281,7 +274,6 @@ a:hover{ color:var(--hc-navy); }
 .hc-hero--split .hc-hero__proof .hc-badge{ margin:0; flex:none; }
 .hc-hero__proof .hc-hero__trust{ display:block; flex:1 1 200px; max-width:270px; margin:0; font-size:.9375rem; line-height:1.5; color:#d6e7f1; }
 .hc-hero__proof .hc-hero__trust::before{ display:none; }
-.hc-hero--split .hc-facts{ margin-top:26px; padding:0; border:0; background:transparent; border-radius:0; gap:12px; }
 .hc-hero__media{ min-height:0; border-radius:96px 24px 24px 24px; box-shadow:0 22px 48px rgba(0,20,32,.2); }
 .hc-hero__media::after{ inset:12px -12px -12px 12px; border-radius:96px 24px 24px 24px; }
 .hc-hero__media img{ object-position:50% 58%; }
@@ -301,7 +293,6 @@ a:hover{ color:var(--hc-navy); }
  .hc-hero--split .hc-cta{ row-gap:14px; }
  .hc-hero__proof{ margin-top:26px; padding-top:22px; gap:16px; }
  .hc-hero__proof .hc-hero__trust{ max-width:none; flex-basis:100%; }
- .hc-hero--split .hc-facts{ margin-top:22px; }
  .hc-hero__media{ margin-top:30px; border-radius:48px 16px 16px 16px; }
 }
 
@@ -313,7 +304,6 @@ a:hover{ color:var(--hc-navy); }
 /* Clean navy hero with a larger foreground photograph. */
 .hc-hero--refined .hc-hero__lead,
 .hc-hero--refined .hc-hero__proof .hc-hero__trust,
-.hc-hero--refined .hc-facts{ color:#fff; }
 .hc-hero--refined .hc-hero__media{ width:100%; align-self:stretch; justify-self:end; margin-top:40px; aspect-ratio:auto; }
 @media(max-width:1023px){ .hc-hero--refined .hc-hero__media{ width:100%; align-self:start; justify-self:center; margin-top:36px; aspect-ratio:4 / 3; } }
 @media(max-width:639px){ .hc-hero--refined .hc-hero__media{ margin-top:32px; } }
@@ -1042,11 +1032,6 @@ a:hover{ color:var(--hc-navy); }
     </a>
       <p class="hc-hero__trust">Owner-operated. Licensed hearing instrument specialists.</p>
     </div>
-
-    <ul class="hc-facts">
-      <li><svg class="hc-icon" aria-hidden="true"><use href="#i-pin"/></svg><span>1800 N. Travis St, Suite D, Sherman, TX 75092</span></li>
-      <li><svg class="hc-icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Monday to Thursday, 9am to 5pm · Friday by appointment</span></li>
-    </ul>
 
     <figure class="hc-hero__media">
       <!-- IMG-HERO-01: illustrative lifestyle photograph; authentic clinic image appears in the location section. -->

@@ -546,3 +546,8 @@ User requested visual distinction between mobile call/text halves. On both pages
 ## Edge-to-edge mobile contact bar, December 1, 2026
 
 Removed outer container padding from the split sticky bar on both pages at the user’s request. Call Us and Text Us now fill equal halves from edge to edge, without a surrounding blue gutter. Moved bottom safe-area allowance into each action so its background extends to the bottom while keeping content above the home indicator. Updated no-JS/footer fallback height to52px plus safe area; existing ResizeObserver handles actual height. Retained internal button spacing, white/dark-blue Text Us styling and local links. Edge geometry, zero container padding/gaps and footer clearance verified at320/393/639px on both pages. Complete HTML pairs match.
+
+
+## Remove hero address and hours, December 2, 2026
+
+User requested removing address and timing from the hero and asked whether this helps. Removed the hero facts list on both pages to simplify the first-screen message; removed its unused CSS and named grid rows so no empty facts row remains. The practice-specific Location sections and footer details are unchanged. Hero city/headline, proof, contact actions and media remain. Desktop/mobile checks at393/1440px verify absent hero facts, retained local Location address/hours and visible hero contact actions. Complete HTML pairs match.
