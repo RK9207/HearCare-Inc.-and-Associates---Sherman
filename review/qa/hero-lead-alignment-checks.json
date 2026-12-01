@@ -1,0 +1,110 @@
+[
+  {
+    "name": "sherman",
+    "width": 320,
+    "left": 20,
+    "headlineLeft": 20,
+    "marginTop": "16px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "sherman",
+    "width": 393,
+    "left": 20,
+    "headlineLeft": 20,
+    "marginTop": "16px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "sherman",
+    "width": 768,
+    "left": 32,
+    "headlineLeft": 32,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "sherman",
+    "width": 1024,
+    "left": 44,
+    "headlineLeft": 44,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "sherman",
+    "width": 1440,
+    "left": 120,
+    "headlineLeft": 120,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "sherman",
+    "width": 1920,
+    "left": 360,
+    "headlineLeft": 360,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 320,
+    "left": 20,
+    "headlineLeft": 20,
+    "marginTop": "16px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 393,
+    "left": 20,
+    "headlineLeft": 20,
+    "marginTop": "16px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 768,
+    "left": 32,
+    "headlineLeft": 32,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 1024,
+    "left": 44,
+    "headlineLeft": 44,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 1440,
+    "left": 120,
+    "headlineLeft": 120,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  },
+  {
+    "name": "gainesville",
+    "width": 1920,
+    "left": 360,
+    "headlineLeft": 360,
+    "marginTop": "18px",
+    "overflow": false,
+    "alignment": "start"
+  }
+]
