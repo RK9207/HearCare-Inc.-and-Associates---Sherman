@@ -182,3 +182,8 @@ Replaced the header logo on both pages with the user-supplied https://files.lead
 ## Header logo enlarged 40%, December 1, 2026
 
 User requested 40% larger logo on both pages. Multiplied logo column/width limits and image max heights by1.4: desktop column430→602px and image72→100.8px; default/tablet columns280→392px and250→350px; image52→72.8px; mobile logo max212→296.8px. Flexible grid columns still shrink to available space on narrow screens so the logo does not collide with actions. Actual narrow-screen growth is constrained by the viewport. Existing logo URL, background, buttons and links are unchanged. Both pages passed header fit/noncollision checks at320/393/639/768/899/1024/1199/1200/1440/1920px using a4:1 image fixture; actual GHL logo pixels were not re-fetched. Complete HTML pairs match.
+
+
+## Restore mobile logo size, December 1, 2026
+
+User requested reverting only the mobile logo enlargement. At the existing mobile breakpoint (max639px), restored the previous212px logo width cap and52px image-height cap on both pages. The larger desktop/tablet sizes remain. Logo image, header colors, menu and contact controls are unchanged.
