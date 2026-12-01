@@ -69,3 +69,8 @@ User requested more prominence for “Take the next step toward easier everyday 
 ## Header background, December 1, 2026
 
 User requested #003b53. Set the header background to that exact color on both pages; other background tokens and sections are unchanged. Complete HTML pairs match.
+
+
+## Header logo replacement, December 1, 2026
+
+Replaced the header logo source on both pages with the user-supplied transparent PNG: https://files.leadconnectorhq.com/file/6af40cdbddcd97ce5ac404ec/logo-hearcare-transparent.png. Existing responsive contain sizing, home link and accessible name remain intact. Footer logo remains absent. Complete HTML pairs match.
