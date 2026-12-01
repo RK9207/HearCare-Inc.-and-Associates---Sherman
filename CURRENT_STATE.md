@@ -199,3 +199,8 @@ User requested less top/bottom space in the top header containing the logo. Redu
 User requested “Call Us” instead of “Call” on CTA buttons and two equal sticky mobile actions: Call Us + number and Text Us + number, with respective phone/message icons. Applied to both pages. Header accessible call labels and contact-sync script now use Call Us. The bottom bar preserves each practice’s existing tel/sms destinations and number data hooks. Each half shows a label above the number beside an18px icon, with a subtle divider and no outer border. Target heights remain at least52px. The bar is still hidden on desktop and while the appointment dialog is open. Added ResizeObserver-based body clearance so enlarged text and safe-area padding do not cover the footer.
 
 Both pages passed nine widths320/360/393/500/639/640/768/1024/1440px: visible labels, correct local tel/SMS links and icons, equal action widths, normal/200% text reflow, reserved footer clearance, header fit and modal hide/restore. Scoped full axe checks passed at320/393px. Sherman320px bar visually inspected. No actual calls or SMS were initiated. Exact external images were not needed for these scoped interaction checks; cached fonts used. Complete HTML pairs match.
+
+
+## Distinct mobile Text Us styling, December 1, 2026
+
+User requested visual distinction between mobile call/text halves. On both pages the sticky Text Us action now has a white background and #003b53 text/phone number/message icon, including hover. Call Us retains its existing blue treatment. Contact destinations, split layout, focus indication and reserved footer space remain unchanged. Computed background/text/SVG stroke checks passed at320/393/639px on both pages. Complete HTML pairs match.
