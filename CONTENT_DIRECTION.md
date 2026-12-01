@@ -379,3 +379,8 @@ Both pages passed nine widths320/360/393/500/639/640/768/1024/1440px: visible la
 ## Remove hero address and hours, December 2, 2026
 
 User requested removing address and timing from the hero and asked whether this helps. Removed the hero facts list on both pages to simplify the first-screen message; removed its unused CSS and named grid rows so no empty facts row remains. The practice-specific Location sections and footer details are unchanged. Hero city/headline, proof, contact actions and media remain. Desktop/mobile checks at393/1440px verify absent hero facts, retained local Location address/hours and visible hero contact actions. Complete HTML pairs match.
+
+
+## Find Us navigation label, December 2, 2026
+
+Renamed Location to Find Us in both desktop and mobile header menus on both pages at the user’s request. Preserved the #location anchor destination and section. Verified two changed labels and one target per page; complete HTML pairs match.
