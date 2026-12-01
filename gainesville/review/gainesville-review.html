@@ -270,9 +270,9 @@ a:hover{ color:var(--hc-navy); }
 .hc-hero--split .hc-btn{ min-height:54px; }
 .hc-hero--split .hc-btn--appt{ background:transparent; color:#fff; border-color:#fff; transition:none; }
 .hc-hero--split .hc-btn--appt:hover,.hc-hero--split .hc-btn--appt:focus-visible{ background:#fff; color:var(--hc-navy); border-color:#fff; }
-.hc-hero__proof{ grid-area:proof; display:flex; flex-wrap:wrap; align-items:center; gap:18px 32px; margin-top:30px; padding-top:26px; border-top:1px solid rgba(183,220,245,.25); }
-.hc-hero--split .hc-hero__proof .hc-badge{ margin:0; flex:none; }
-.hc-hero__proof .hc-hero__trust{ display:block; flex:1 1 200px; max-width:270px; margin:0; font-size:.9375rem; line-height:1.5; color:#d6e7f1; }
+.hc-hero__proof{ grid-area:proof; display:grid; justify-items:start; align-content:start; gap:14px; margin-top:30px; padding-top:16px; border-top:1px solid rgba(183,220,245,.25); }
+.hc-hero--split .hc-hero__proof .hc-badge{ grid-area:auto; margin:0; flex:none; }
+.hc-hero__proof .hc-hero__trust{ display:block; max-width:none; margin:0; font-size:.9375rem; line-height:1.5; color:#d6e7f1; }
 .hc-hero__proof .hc-hero__trust::before{ display:none; }
 .hc-hero__media{ min-height:0; border-radius:96px 24px 24px 24px; box-shadow:0 22px 48px rgba(0,20,32,.2); }
 .hc-hero__media::after{ inset:12px -12px -12px 12px; border-radius:96px 24px 24px 24px; }
@@ -291,8 +291,7 @@ a:hover{ color:var(--hc-navy); }
  .hc-hero__lead{ margin-top:16px; }
  .hc-hero__actions{ margin-top:28px; }
  .hc-hero--split .hc-cta{ row-gap:14px; }
- .hc-hero__proof{ margin-top:26px; padding-top:22px; gap:16px; }
- .hc-hero__proof .hc-hero__trust{ max-width:none; flex-basis:100%; }
+ .hc-hero__proof{ margin-top:26px; padding-top:16px; gap:14px; }
  .hc-hero__media{ margin-top:30px; border-radius:48px 16px 16px 16px; }
 }
 
@@ -303,7 +302,6 @@ a:hover{ color:var(--hc-navy); }
 
 /* Clean navy hero with a larger foreground photograph. */
 .hc-hero--refined .hc-hero__lead,
-.hc-hero--refined .hc-hero__proof .hc-hero__trust,
 .hc-hero--refined .hc-hero__media{ width:100%; align-self:stretch; justify-self:end; margin-top:40px; aspect-ratio:auto; }
 @media(max-width:1023px){ .hc-hero--refined .hc-hero__media{ width:100%; align-self:start; justify-self:center; margin-top:36px; aspect-ratio:4 / 3; } }
 @media(max-width:639px){ .hc-hero--refined .hc-hero__media{ margin-top:32px; } }

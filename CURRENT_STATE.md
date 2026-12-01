@@ -214,3 +214,10 @@ Removed outer container padding from the split sticky bar on both pages at the u
 ## Remove hero address and hours, December 2, 2026
 
 User requested removing address and timing from the hero and asked whether this helps. Removed the hero facts list on both pages to simplify the first-screen message; removed its unused CSS and named grid rows so no empty facts row remains. The practice-specific Location sections and footer details are unchanged. Hero city/headline, proof, contact actions and media remain. Desktop/mobile checks at393/1440px verify absent hero facts, retained local Location address/hours and visible hero contact actions. Complete HTML pairs match.
+
+
+## Hero trust text beneath divider, December 2, 2026
+
+User supplied screenshots showing the Owner-operated statement too low and requested it directly below the line on both pages. Found a combined selector accidentally applying hero-media styles (40px top margin, stretching and right alignment) to the trust paragraph. Removed only the trust selector from that media-style rule; left the other selectors unchanged. Made the proof group a compact start-aligned grid, placed the unchanged trust paragraph first, removed its obsolete mobile flex-basis and reset the nested Sherman rating to normal grid placement. The statement now starts16px beneath the divider, with Sherman’s existing Google rating below it. No review added to Gainesville. Copy, links and rating values are unchanged.
+
+Verified trust is first, left-aligned,17px from the group top including its1px border, with no overflow and rating below, at320/393/768/1024/1440/1920px on both pages. Sherman desktop and Gainesville mobile proof captures visually inspected. Exact local image/font fixtures used; no external pixel verification or deployment. Complete HTML pairs match.
