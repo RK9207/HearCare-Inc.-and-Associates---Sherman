@@ -236,3 +236,8 @@ Renamed Location to Find Us in both desktop and mobile header menus on both page
 ## Desktop header padding refinement, December 8, 2026
 
 User requested less spacing above/below the desktop logo and CTA buttons. Reduced desktop logo-row padding from6px to2px per side at the existing1200px desktop breakpoint on both pages. Logo/button sizes, navigation-row spacing and all mobile/tablet rules remain unchanged. Complete HTML pairs match.
+
+
+## Remove remaining desktop header padding, December 8, 2026
+
+User requested a further reduction. Set the desktop logo/CTA row’s vertical padding to0 on both pages, replacing2px per side. Mobile/tablet rules, logo size and CTA/nav dimensions remain unchanged. Verified scoped desktop declaration and matching complete HTML pairs.
