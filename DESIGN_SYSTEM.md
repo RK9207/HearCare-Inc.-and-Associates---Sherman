@@ -563,3 +563,8 @@ Verified trust is first, left-aligned,17px from the group top including its1px b
 ## Hero supporting paragraph left alignment, December 2, 2026
 
 User supplied both live-page screenshots showing the supporting paragraph inset to the right. Removed the remaining .hc-hero__lead selector accidentally grouped with the hero-media rule. That rule now applies only to the photograph; supporting text resumes its own normal block flow and18px desktop/16px mobile top spacing. Both paragraphs align with the H1 left edge; image styling, text content, benefit accent, trust/rating placement and CTA links remain unchanged. Checks at320/393/768/1024/1440/1920px on both pages verify matching left edges, correct margins and no paragraph overflow. Sherman1440px text composition visually inspected. Exact local font fixtures used; complete HTML pairs match.
+
+
+## Desktop header padding refinement, December 8, 2026
+
+User requested less spacing above/below the desktop logo and CTA buttons. Reduced desktop logo-row padding from6px to2px per side at the existing1200px desktop breakpoint on both pages. Logo/button sizes, navigation-row spacing and all mobile/tablet rules remain unchanged. Complete HTML pairs match.

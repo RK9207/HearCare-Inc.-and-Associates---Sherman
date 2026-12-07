@@ -138,3 +138,8 @@ User supplied both live-page screenshots showing the supporting paragraph inset 
 ## Find Us navigation label, December 2, 2026
 
 Renamed Location to Find Us in both desktop and mobile header menus on both pages at the user’s request. Preserved the #location anchor destination and section. Verified two changed labels and one target per page; complete HTML pairs match.
+
+
+## Desktop header padding refinement, December 8, 2026
+
+User requested less spacing above/below the desktop logo and CTA buttons. Reduced desktop logo-row padding from6px to2px per side at the existing1200px desktop breakpoint on both pages. Logo/button sizes, navigation-row spacing and all mobile/tablet rules remain unchanged. Complete HTML pairs match.
